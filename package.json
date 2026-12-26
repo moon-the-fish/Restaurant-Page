@@ -1,0 +1,28 @@
+{
+  "name": "restaurant-page",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moon-the-fish/Restaurant-Page.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/moon-the-fish/Restaurant-Page/issues"
+  },
+  "homepage": "https://github.com/moon-the-fish/Restaurant-Page#readme",
+  "dependencies": {
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3"
+  },
+  "devDependencies": {
+    "webpack-dev-server": "^6.4.1"
+  }
+}
